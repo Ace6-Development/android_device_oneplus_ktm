@@ -22,8 +22,8 @@ PRODUCT_MODEL := PLQ110
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 16 BP2A.250605.015 1785914195466 release-keys" \
-    BuildFingerprint=OnePlus/PLQ110/OP6113L1:16/BP2A.250605.015/B.19fa10c_b26ef2_b26ef5:user/release-keys \
+    BuildDesc="qssi-user 17 CP2A.260605.016 1796445478717 release-keys" \
+    BuildFingerprint=OnePlus/PLQ110/OP6113L1:17/CP2A.260605.016/B.1216ecc_1552299_15388ae:user/release-keys \
     DeviceName=OP6113L1 \
     DeviceProduct=PLQ110 \
     SystemDevice=OP6113L1 \
